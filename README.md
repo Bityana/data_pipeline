@@ -13,4 +13,4 @@
 docker compose up --build
 ```
 
-(Provide your own `docker-compose.yaml` if you like.)
+
